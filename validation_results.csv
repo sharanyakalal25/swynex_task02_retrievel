@@ -1,0 +1,4 @@
+test_id,test_case,status,pass_fail
+T01,Normal input,OK,PASS
+T02,Missing or empty input,ERROR_EMPTY_INPUT,PASS
+T03,Constraint violation,ABSTAIN_PRIVACY_CONSTRAINT,PASS

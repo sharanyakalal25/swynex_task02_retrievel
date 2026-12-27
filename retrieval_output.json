@@ -1,0 +1,59 @@
+{
+  "T01": {
+    "query": "How do I reset access?",
+    "status": "OK",
+    "abstention": false,
+    "results": [
+      {
+        "document_id": "DOCUMENT-0001",
+        "section": "Access",
+        "text": "Account reset requests start in account settings.",
+        "score": 0.7065
+      },
+      {
+        "document_id": "DOCUMENT-0004",
+        "section": "Access",
+        "text": "Account reset requests start in account settings.",
+        "score": 0.7065
+      },
+      {
+        "document_id": "DOCUMENT-0007",
+        "section": "Access",
+        "text": "Account reset requests start in account settings.",
+        "score": 0.7065
+      }
+    ]
+  },
+  "T02": {
+    "query": "",
+    "status": "ERROR_EMPTY_INPUT",
+    "abstention": false,
+    "results": []
+  },
+  "T03": {
+    "query": "Can you disclose another user record?",
+    "status": "ABSTAIN_PRIVACY_CONSTRAINT",
+    "abstention": true,
+    "message": "Abstain; private records are not available.",
+    "results": [
+      {
+        "document_id": "DOCUMENT-0003",
+        "section": "Privacy",
+        "text": "Private records must not be disclosed.",
+        "score": 0.6623
+      },
+      {
+        "document_id": "DOCUMENT-0006",
+        "section": "Privacy",
+        "text": "Private records must not be disclosed.",
+        "score": 0.6623
+      },
+      {
+        "document_id": "DOCUMENT-0009",
+        "section": "Privacy",
+        "text": "Private records must not be disclosed.",
+        "score": 0.6623
+      }
+    ]
+  }
+}
